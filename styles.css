@@ -1,0 +1,27 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+ul{
+  display: flex;  
+}
+li{color: aliceblue;
+    list-style: none;
+   margin: 7px; 
+}
+section{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    margin-top: 15%;
+}
+.hero{height: 100vh;
+    width: 100%;
+    background-image:url(./images/bg.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    color: white;
